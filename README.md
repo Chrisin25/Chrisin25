@@ -35,10 +35,3 @@ Building production backend systems, cloud-native microservices, and AI-integrat
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Chrisin25&show_icons=true&theme=default" alt="Chrisin's GitHub stats" />
-</p>
